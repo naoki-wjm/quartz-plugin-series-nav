@@ -1,0 +1,79 @@
+{
+  "name": "quartz-plugin-series-nav",
+  "version": "1.0.0",
+  "description": "Previous/next episode navigation for serialized content, driven by a `next` frontmatter link. Quartz v5 component plugin.",
+  "type": "module",
+  "license": "MIT",
+  "author": "naoki-wjm",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./components": {
+      "types": "./dist/components/index.d.ts",
+      "import": "./dist/components/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "sideEffects": false,
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "preact": "^10.0.0",
+    "vfile": "^6.0.3"
+  },
+  "peerDependenciesMeta": {
+    "preact": {
+      "optional": false
+    },
+    "vfile": {
+      "optional": true
+    }
+  },
+  "dependencies": {
+    "@quartz-community/types": "github:quartz-community/types",
+    "@quartz-community/utils": "github:quartz-community/utils",
+    "github-slugger": "^2.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.0",
+    "preact": "^10.28.2",
+    "sass": "^1.97.3",
+    "tsup": "^8.5.0",
+    "typescript": "^5.9.3",
+    "vfile": "^6.0.3"
+  },
+  "quartz": {
+    "name": "series-nav",
+    "displayName": "Series Nav",
+    "category": [
+      "component"
+    ],
+    "version": "1.0.0",
+    "quartzVersion": ">=5.0.0",
+    "dependencies": [],
+    "defaultOrder": 50,
+    "defaultEnabled": true,
+    "defaultOptions": {},
+    "components": {
+      "SeriesNav": {
+        "displayName": "Series Nav",
+        "defaultPosition": "afterBody",
+        "defaultPriority": 20
+      }
+    }
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

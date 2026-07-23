@@ -1,0 +1,26 @@
+.series-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin: 2rem 0 1rem 0;
+  padding-top: 1rem;
+  border-top: 1px solid var(--lightgray);
+
+  & > div {
+    flex: 1;
+
+    &.series-nav-toc {
+      text-align: center;
+    }
+
+    &.series-nav-next {
+      text-align: right;
+    }
+  }
+
+  a {
+    display: inline-block;
+    font-weight: 600;
+  }
+}
